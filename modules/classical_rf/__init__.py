@@ -1,0 +1,1 @@
+"""Classical RF channel module."""
