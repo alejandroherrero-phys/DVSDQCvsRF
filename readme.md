@@ -1,6 +1,10 @@
-# DVSDQCvsRF: Comparative Benchmarking Suite
-WIP- not yet executing.
+# Urban FSO Direct Quantum Channel Simulation
 
-This repository forms part of a project inside "Quantum Information and Communication" course of UC3M's Master in Quantum Technologies and Engineering.
+## WIP!! EXPECTED:
 
-It simulates both a discrete variable secure direct quantum channel (DV-SDQC) and a classical RF 60GHz QAM-64 classical channel in the context of an Urban FSO link.
+## Overview
+This repository provides an interactive simulation of a Direct Quantum Channel (DQC) over Free Space Optics (FSO) in an urban environment. It models the physical layer perturbations and security.
+
+## Interactive Exploration
+You will not need to read the source code to explore this project. The simulation will be fully accessible through interactive Jupyter Notebooks.
+
