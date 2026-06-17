@@ -39,7 +39,6 @@ env/
 
 # Jupyter Notebook
 .ipynb_checkpoints
-*.ipynb
 
 # Generated plots and data
 *.png
