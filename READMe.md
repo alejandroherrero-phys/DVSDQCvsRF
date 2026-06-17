@@ -43,11 +43,7 @@ Simulation Environment:
 
 ### Theoretical guide.
 
-### Security & Adversary:
-    Pre-decoding decoy state verification
-    Intercept-and-resend attacks
-    Beam-splitting attacks
-    Information leakage quantification
+### Security & Adversary.
 
 ### Further benchmarks implementation.
 
